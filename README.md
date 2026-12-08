@@ -12,7 +12,7 @@
 > > - [![](https://img.shields.io/badge/-Test%20Automation%20U-17a2b8)](https://testautomationu.applitools.com/me.html#ahtee)
 > > - [![](https://img.shields.io/badge/-LinkedIn-blue)](https://www.linkedin.com/in/otteben)
 > > - [![](https://img.shields.io/badge/-GitLab-orange)](https://gitlab.com/ahtee)
-> > - 
+
 <!--
 > music
 > > - [![](https://img.shields.io/badge/Spotify-green)](https://open.spotify.com/user/ahteezy)
