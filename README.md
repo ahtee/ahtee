@@ -7,13 +7,14 @@
 > > - [![](https://img.shields.io/badge/duolingo-success)](https://www.duolingo.com/profile/Ahteezy)
 > > - [![](https://img.shields.io/badge/Hacker-Rank-green)](https://www.hackerrank.com/profile/ahtee)
 > > - [![](https://img.shields.io/badge/Code-Academy-white)](https://www.codecademy.com/profiles/ahtee)
-> > - [![](https://img.shields.io/badge/Pluralsight-f6a192)](https://app.pluralsight.com/profile/ahtee)
 > > - [![](https://img.shields.io/badge/freeCodeCamp-green)](https://www.freecodecamp.org/ahtee)
 > > - [![](https://img.shields.io/badge/-Test%20Automation%20U-17a2b8)](https://testautomationu.applitools.com/me.html#ahtee)
 > > - [![](https://img.shields.io/badge/-LinkedIn-blue)](https://www.linkedin.com/in/otteben)
 > > - [![](https://img.shields.io/badge/-GitLab-orange)](https://gitlab.com/ahtee)
 
 <!--
+> > - [![](https://img.shields.io/badge/Pluralsight-f6a192)](https://app.pluralsight.com/profile/ahtee)
+
 > music
 > > - [![](https://img.shields.io/badge/Spotify-green)](https://open.spotify.com/user/ahteezy)
 > > - [![](https://img.shields.io/badge/SoundCloud-orange)](https://soundcloud.com/4500006)
