@@ -3,13 +3,14 @@
 <img width="375" height="319" alt="Screenshot 2026-04-17 at 7 54 07 AM" src="https://github.com/user-attachments/assets/3c74cade-3992-4630-8e93-9227dd280935" />
 
 > links:
+> > - [![](https://img.shields.io/badge/-LinkedIn-blue)](https://www.linkedin.com/in/otteben)
 > > - ![](https://img.shields.io/badge/Claude-Academy-orange)
+> > - [![](https://img.shields.io/badge/Hugging-Face-yellow)](https://huggingface.co/ahtea)
 > > - [![](https://img.shields.io/badge/duolingo-success)](https://www.duolingo.com/profile/Ahteezy)
 > > - [![](https://img.shields.io/badge/Hacker-Rank-green)](https://www.hackerrank.com/profile/ahtee)
 > > - [![](https://img.shields.io/badge/Code-Academy-white)](https://www.codecademy.com/profiles/ahtee)
 > > - [![](https://img.shields.io/badge/freeCodeCamp-green)](https://www.freecodecamp.org/ahtee)
 > > - [![](https://img.shields.io/badge/-Test%20Automation%20U-17a2b8)](https://testautomationu.applitools.com/me.html#ahtee)
-> > - [![](https://img.shields.io/badge/-LinkedIn-blue)](https://www.linkedin.com/in/otteben)
 > > - [![](https://img.shields.io/badge/-GitLab-orange)](https://gitlab.com/ahtee)
 
 <!--
